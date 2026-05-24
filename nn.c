@@ -66,12 +66,6 @@ int main(void)
 	nn_forward(nn);
 	printf("%zu + %zu + %zu = %f\n", i, j, k, MAT_AT(NN_OUTPUT(nn), 0, 0));
       }
-      /*
-	MAT_AT(NN_INPUT(nn), 0, 0) = i;
-	MAT_AT(NN_INPUT(nn), 0, 1) = j;
-	nn_forward(nn);
-	printf("%zu ^ %zu = %f\n", i, j, MAT_AT(NN_OUTPUT(nn), 0, 0));
-      */
     }
   }
   printf("-----------------------------------------\n");
